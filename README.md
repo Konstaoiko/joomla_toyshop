@@ -31,7 +31,18 @@ It includes multiple pages, consistent branding, and a clean, user-friendly inte
 - JavaScript
 
 ## Screenshots
-Homepage, shop, and contact page screenshots will be added to showcase the final layout and design.
+
+### Homepage
+![Homepage](screenshots/home.png)
+
+### Our Toys
+![Our Toys](screenshots/ourtoys.png)
+
+### About Us
+![About Us](screenshots/aboutus.png)
+
+### Contact
+![Contact](screenshots/contact.png)
 
 ## Notes
 This is a demo/sample project created to showcase full website design and Joomla CMS development skills.  
